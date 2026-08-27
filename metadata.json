@@ -1,0 +1,7 @@
+{
+  "name": "Vibrant Schedule",
+  "description": "Personal schedule and event calendar application with intuitive monthly view and event management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
